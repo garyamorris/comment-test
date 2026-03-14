@@ -24,6 +24,8 @@ py -3 .\youtube_live_moment_tracking.py
 - `youtube_live_moment_tracking.py`: incrementally assign live YouTube comments into evolving moments
 - `youtube_live_moments_with_news.py`: live moment tracking with external news context mixed in
 - `youtube_live_moment_learned_retrieval.py`: embedding shortlist plus learned routing for live moments
+- `youtube_live_attention_tracking.py`: rolling five-minute attention model across transcript, comments, events, and polls
+- `youtube_live_attention_workflow.py`: use an attention snapshot to steer downstream live-workflow outputs
 - `review_sentiment_anchor_grouping.py`: simple sentiment grouping with embedding anchors
 - `review_sentiment_anchor_scoring.py`: positive-to-negative sentiment scoring with anchor vectors
 - `review_embedding_clustering.py`: basic clustering example for review embeddings
